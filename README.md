@@ -1,7 +1,7 @@
 <h1 align="center">Yoo, I'm Emanuele</h1>
 <h3 align="center">CS Student from Italy 🍕, focused on BackEnd Development and AI 🚀.</h3>
 
-- 🔭 I’m currently working on **Continuo (not yet public 🤫)**
+- 🔭 I’m currently working on **Continuum (not yet public 🤫)**
 
 - 🌱 I’m currently learning **Go**
 
